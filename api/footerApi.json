@@ -1,0 +1,20 @@
+ [
+  {
+    "id": 1,
+    "icon": "MdPlace",
+    "title": "Find Us",
+    "details": "21, Anna Nagar, Chennai, Tamil Nadu, India"
+  },
+  {
+    "id": 2,
+    "icon": "MdCall",
+    "title": "Call Us",
+    "details": "+91 98765 43210"
+  },
+  {
+    "id": 3,
+    "icon": "MdEmail",
+    "title": "Mail Us",
+    "details": "support@countryapp.com"
+  }
+]

@@ -1,0 +1,352 @@
+[
+  {
+    "id": 1,
+    "countryName": "India",
+    "capital": "New Delhi",
+    "population": 1438000000,
+    "interestingFact": "India is home to the Taj Mahal and has the largest democracy in the world."
+  },
+  {
+    "id": 2,
+    "countryName": "Japan",
+    "capital": "Tokyo",
+    "population": 123300000,
+    "interestingFact": "Japan consists of over 6,000 islands and is famous for sushi and anime."
+  },
+  {
+    "id": 3,
+    "countryName": "Brazil",
+    "capital": "Brasília",
+    "population": 216400000,
+    "interestingFact": "Brazil contains most of the Amazon Rainforest and is famous for Carnival."
+  },
+  {
+    "id": 4,
+    "countryName": "Canada",
+    "capital": "Ottawa",
+    "population": 40100000,
+    "interestingFact": "Canada has more lakes than the rest of the world's lakes combined."
+  },
+  {
+    "id": 5,
+    "countryName": "Australia",
+    "capital": "Canberra",
+    "population": 26700000,
+    "interestingFact": "Australia is the only country that is also a continent."
+  },
+  {
+    "id": 6,
+    "countryName": "Germany",
+    "capital": "Berlin",
+    "population": 84500000,
+    "interestingFact": "Germany is known for the invention of the automobile and Oktoberfest."
+  },
+  {
+    "id": 7,
+    "countryName": "Egypt",
+    "capital": "Cairo",
+    "population": 112700000,
+    "interestingFact": "Egypt is home to the ancient pyramids and the Nile River."
+  },
+  {
+    "id": 8,
+    "countryName": "France",
+    "capital": "Paris",
+    "population": 68300000,
+    "interestingFact": "France is the most visited country in the world."
+  },
+  {
+    "id": 9,
+    "countryName": "South Africa",
+    "capital": "Pretoria",
+    "population": 62000000,
+    "interestingFact": "South Africa has three capital cities."
+  },
+  {
+    "id": 10,
+    "countryName": "United States",
+    "capital": "Washington, D.C.",
+    "population": 339000000,
+    "interestingFact": "The United States has 50 states and is home to Silicon Valley."
+  },
+  {
+    "id": 11,
+    "countryName": "China",
+    "capital": "Beijing",
+    "population": 1412000000,
+    "interestingFact": "China is home to the Great Wall, one of the world's largest structures."
+  },
+  {
+    "id": 12,
+    "countryName": "Russia",
+    "capital": "Moscow",
+    "population": 144000000,
+    "interestingFact": "Russia is the largest country in the world by land area."
+  },
+  {
+    "id": 13,
+    "countryName": "Mexico",
+    "capital": "Mexico City",
+    "population": 129000000,
+    "interestingFact": "Mexico introduced chocolate, chili, and corn to the world."
+  },
+  {
+    "id": 14,
+    "countryName": "Italy",
+    "capital": "Rome",
+    "population": 58800000,
+    "interestingFact": "Italy is home to the Roman Empire and famous for pizza and pasta."
+  },
+  {
+    "id": 15,
+    "countryName": "Spain",
+    "capital": "Madrid",
+    "population": 48500000,
+    "interestingFact": "Spain hosts the famous La Tomatina tomato festival."
+  },
+  {
+    "id": 16,
+    "countryName": "Argentina",
+    "capital": "Buenos Aires",
+    "population": 46000000,
+    "interestingFact": "Argentina is famous for tango dancing and Messi."
+  },
+  {
+    "id": 17,
+    "countryName": "South Korea",
+    "capital": "Seoul",
+    "population": 51700000,
+    "interestingFact": "South Korea is globally known for K-pop and advanced technology."
+  },
+  {
+    "id": 18,
+    "countryName": "Indonesia",
+    "capital": "Jakarta",
+    "population": 277000000,
+    "interestingFact": "Indonesia has more than 17,000 islands."
+  },
+  {
+    "id": 19,
+    "countryName": "Saudi Arabia",
+    "capital": "Riyadh",
+    "population": 36900000,
+    "interestingFact": "Saudi Arabia contains the holy cities of Mecca and Medina."
+  },
+  {
+    "id": 20,
+    "countryName": "Turkey",
+    "capital": "Ankara",
+    "population": 85600000,
+    "interestingFact": "Turkey connects both Europe and Asia."
+  },
+  {
+    "id": 21,
+    "countryName": "Thailand",
+    "capital": "Bangkok",
+    "population": 71800000,
+    "interestingFact": "Thailand is known as the Land of Smiles."
+  },
+  {
+    "id": 22,
+    "countryName": "Vietnam",
+    "capital": "Hanoi",
+    "population": 100000000,
+    "interestingFact": "Vietnam is the world's second-largest coffee exporter."
+  },
+  {
+    "id": 23,
+    "countryName": "Pakistan",
+    "capital": "Islamabad",
+    "population": 241000000,
+    "interestingFact": "Pakistan is home to K2, the world's second-highest mountain."
+  },
+  {
+    "id": 24,
+    "countryName": "Bangladesh",
+    "capital": "Dhaka",
+    "population": 173000000,
+    "interestingFact": "Bangladesh has one of the largest river deltas in the world."
+  },
+  {
+    "id": 25,
+    "countryName": "Nepal",
+    "capital": "Kathmandu",
+    "population": 30800000,
+    "interestingFact": "Nepal is home to Mount Everest."
+  },
+  {
+    "id": 26,
+    "countryName": "Sri Lanka",
+    "capital": "Sri Jayawardenepura Kotte",
+    "population": 22000000,
+    "interestingFact": "Sri Lanka is famous for tea production and beautiful beaches."
+  },
+  {
+    "id": 27,
+    "countryName": "New Zealand",
+    "capital": "Wellington",
+    "population": 5300000,
+    "interestingFact": "New Zealand was the filming location for The Lord of the Rings."
+  },
+  {
+    "id": 28,
+    "countryName": "Norway",
+    "capital": "Oslo",
+    "population": 5500000,
+    "interestingFact": "Norway is famous for its fjords and Northern Lights."
+  },
+  {
+    "id": 29,
+    "countryName": "Sweden",
+    "capital": "Stockholm",
+    "population": 10600000,
+    "interestingFact": "Sweden created Spotify and IKEA."
+  },
+  {
+    "id": 30,
+    "countryName": "Finland",
+    "capital": "Helsinki",
+    "population": 5600000,
+    "interestingFact": "Finland is known as the happiest country in the world."
+  },
+  {
+    "id": 31,
+    "countryName": "Denmark",
+    "capital": "Copenhagen",
+    "population": 6000000,
+    "interestingFact": "Denmark is the birthplace of LEGO."
+  },
+  {
+    "id": 32,
+    "countryName": "Netherlands",
+    "capital": "Amsterdam",
+    "population": 18000000,
+    "interestingFact": "The Netherlands is famous for tulips, canals, and bicycles."
+  },
+  {
+    "id": 33,
+    "countryName": "Belgium",
+    "capital": "Brussels",
+    "population": 11800000,
+    "interestingFact": "Belgium is famous for waffles, chocolate, and fries."
+  },
+  {
+    "id": 34,
+    "countryName": "Switzerland",
+    "capital": "Bern",
+    "population": 8900000,
+    "interestingFact": "Switzerland is known for watches, chocolate, and the Alps."
+  },
+  {
+    "id": 35,
+    "countryName": "Austria",
+    "capital": "Vienna",
+    "population": 9200000,
+    "interestingFact": "Austria was home to composer Mozart."
+  },
+  {
+    "id": 36,
+    "countryName": "Poland",
+    "capital": "Warsaw",
+    "population": 37800000,
+    "interestingFact": "Poland is the birthplace of astronomer Nicolaus Copernicus."
+  },
+  {
+    "id": 37,
+    "countryName": "Ukraine",
+    "capital": "Kyiv",
+    "population": 37000000,
+    "interestingFact": "Ukraine is known for its sunflower fields."
+  },
+  {
+    "id": 38,
+    "countryName": "Greece",
+    "capital": "Athens",
+    "population": 10400000,
+    "interestingFact": "Greece is considered the birthplace of democracy."
+  },
+  {
+    "id": 39,
+    "countryName": "Portugal",
+    "capital": "Lisbon",
+    "population": 10300000,
+    "interestingFact": "Portugal is famous for explorers like Vasco da Gama."
+  },
+  {
+    "id": 40,
+    "countryName": "Ireland",
+    "capital": "Dublin",
+    "population": 5300000,
+    "interestingFact": "Ireland is called the Emerald Isle because of its greenery."
+  },
+  {
+    "id": 41,
+    "countryName": "Nigeria",
+    "capital": "Abuja",
+    "population": 227000000,
+    "interestingFact": "Nigeria has the largest population in Africa."
+  },
+  {
+    "id": 42,
+    "countryName": "Kenya",
+    "capital": "Nairobi",
+    "population": 56000000,
+    "interestingFact": "Kenya is famous for safaris and wildlife reserves."
+  },
+  {
+    "id": 43,
+    "countryName": "Morocco",
+    "capital": "Rabat",
+    "population": 38000000,
+    "interestingFact": "Morocco is known for colorful markets and desert landscapes."
+  },
+  {
+    "id": 44,
+    "countryName": "Ethiopia",
+    "capital": "Addis Ababa",
+    "population": 126000000,
+    "interestingFact": "Ethiopia follows a unique calendar with 13 months."
+  },
+  {
+    "id": 45,
+    "countryName": "Peru",
+    "capital": "Lima",
+    "population": 34000000,
+    "interestingFact": "Peru is home to the ancient city of Machu Picchu."
+  },
+  {
+    "id": 46,
+    "countryName": "Chile",
+    "capital": "Santiago",
+    "population": 19600000,
+    "interestingFact": "Chile is one of the longest countries in the world."
+  },
+  {
+    "id": 47,
+    "countryName": "Colombia",
+    "capital": "Bogotá",
+    "population": 53000000,
+    "interestingFact": "Colombia is one of the largest coffee producers globally."
+  },
+  {
+    "id": 48,
+    "countryName": "Cuba",
+    "capital": "Havana",
+    "population": 11100000,
+    "interestingFact": "Cuba is famous for classic cars and cigars."
+  },
+  {
+    "id": 49,
+    "countryName": "Iceland",
+    "capital": "Reykjavík",
+    "population": 393000,
+    "interestingFact": "Iceland has volcanoes, glaciers, and geothermal lagoons."
+  },
+  {
+    "id": 50,
+    "countryName": "Philippines",
+    "capital": "Manila",
+    "population": 117000000,
+    "interestingFact": "The Philippines has more than 7,000 islands."
+  }
+]
